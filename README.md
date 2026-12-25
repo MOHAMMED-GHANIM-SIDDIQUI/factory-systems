@@ -5,9 +5,11 @@
 
 **[Open the live site](https://mohammed-ghanim-siddiqui.github.io/factory-systems/)** and try it: cut a sheet of glass, break a factory gate's network, or run a message sender that refuses to send twice.
 
-<a href="https://mohammed-ghanim-siddiqui.github.io/factory-systems/"><img src="images/demo.gif" width="100%" alt="The live demos: glass sheets being cut, gate entries surviving a lost network, and 60 messages sent without a repeat"></a>
+<a href="https://mohammed-ghanim-siddiqui.github.io/factory-systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif"><img src="images/demo.gif" width="100%" alt="The live demos: glass sheets being cut, gate entries surviving a lost network, and 60 messages sent without a repeat"></picture></a>
 
 I am the only engineer on a glass and solar manufacturer's AI and automation work. Their code and data are private. This repository holds **fresh, simplified versions of the ideas that mattered most**, written with AI coding agents, on made-up data, with tests.
+
+[![Tests](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml/badge.svg)](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml)
 
 ## The code
 
