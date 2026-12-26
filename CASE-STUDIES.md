@@ -1,8 +1,34 @@
 # Case studies
 
-These are eight of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
+These are ten of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
 
 The figures come from my project reports up to December 2026. Customer names, amounts and private links are not included.
+
+## Railway invoice register
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#railway"><img src="images/railway-register.webp" width="100%" alt="A recording of the railway invoice register with sample data: an invoice is added from its PDF, a warranty claim is followed, and the auditor checks the entry"></a>
+
+**Requirement.** Birkan makes window glass for Indian Railways. Railway invoices and payments were recorded by hand in separate books, so finding what was still due on a bill meant looking through several of them.
+
+**Solution.** One online register for four financial years. Staff can add an invoice by dropping in its PDF, record payments and deductions against it, and view the same data by invoice, purchase order, date or deduction. Warranty claims are followed from the railway's notice to the refund.
+
+**Safeguards.** The register opens only after a person signs in. There are four roles, and new entries wait for the auditor. If two people change the same invoice, the second save is refused and the newer version is shown. Checked figures can be locked, and the first reading from the book is always kept.
+
+**Results.** 1,577 invoices and 2,214 payment entries moved from the books and compared with each other. The register has been shared by the team since 21 December 2026, with a 59-page guide for new users.
+
+**Next steps.** New payment book pages still reach me as photos once a month. I would like the team to enter payment advices directly instead.
+
+[Watch the recording on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#railway). It shows the actual app with sample data.
+
+## Railway inspection reports
+
+**Requirement.** Prepare inspection and test reports for railway orders in the formats that the inspectors expect.
+
+**Solution.** I went through 30 earlier reports and found nine recurring formats. The editor keeps the layout of each one fixed and lets staff change the measurements, observations and order details, then print on the company letterhead.
+
+**Safeguards.** Every printed version is stored with its own ID and a copy of its data, so it can be found and printed again.
+
+**Results.** In the first checked batch, 192 of 195 drafts became finished reports. The other three were left out because the source was only a picture, without enough data to support a report.
 
 ## WhatsApp outreach
 
@@ -32,7 +58,7 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/whatsapp-
 
 **Results.** In use since November 2026 for 102 workers in 11 departments, with 3,600+ entries and exits recorded and 136 automated tests.
 
-Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
+[Recording of the app with sample workers](https://mohammed-ghanim-siddiqui.github.io/#gate). Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
 
 ## Order Studio
 
@@ -46,7 +72,7 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/gate-ledg
 
 **Next steps.** It currently works as a workspace with drafts and exports. I would like to add a shared order database with one ID that follows an order through every stage.
 
-Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai)
+[Recording of the tool with its sample invoice](https://mohammed-ghanim-siddiqui.github.io/#orders). Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai)
 
 ## Document register
 

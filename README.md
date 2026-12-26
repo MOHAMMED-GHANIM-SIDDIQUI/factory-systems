@@ -8,7 +8,7 @@ Case studies and sample code from my work as the only engineer on the Birkan Eng
 [![Tests](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml/badge.svg)](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml)
 
 - **[Case studies](CASE-STUDIES.md)**: the requirement, solution, safeguards and results for the main tools.
-- **[Portfolio](https://mohammed-ghanim-siddiqui.github.io/)**: live demos, films and CV.
+- **[Portfolio](https://mohammed-ghanim-siddiqui.github.io/)**: recordings of the actual tools, live demos, films and CV.
 
 ## Projects
 
