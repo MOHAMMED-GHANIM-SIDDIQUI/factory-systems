@@ -7,19 +7,31 @@
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/factory-systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif"><img src="images/demo.gif" width="100%" alt="The live demos: glass sheets being cut, gate entries surviving a lost network, and 60 messages sent without a repeat"></picture></a>
 
-I am the only engineer on a glass and solar manufacturer's AI and automation work. Their code and data are private. This repository holds **fresh, simplified versions of the ideas that mattered most**, written with AI coding agents, on made-up data, with tests.
+I am the only engineer on a glass and solar manufacturer's AI and automation work. Their code and data are private. What I can show in the open are the ideas that mattered most.
 
 [![Tests](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml/badge.svg)](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/actions/workflows/tests.yml)
 
-## The code
+## Start here
 
-| Folder | The problem | The idea |
+- **[Case studies](CASE-STUDIES.md)**: the real tools, how each one stays safe, what it has done so far, and what I would still improve.
+- **[My portfolio](https://mohammed-ghanim-siddiqui.github.io/)**: one day at the factory, told through those tools.
+
+## Each idea has its own project
+
+These began in this repository and grew. Each one has a live page, tests and made-up data.
+
+| Project | The problem | |
 | --- | --- | --- |
-| [`glass-cut-planner`](glass-cut-planner) | Glass snaps edge to edge, so most packing layouts cannot be cut | Guillotine cutting that compares which sheet sizes to stock |
-| [`gate-ledger`](gate-ledger) | A guard's phone loses signal in the middle of a shift change | An append-only log and request IDs, so a resend is harmless |
-| [`sender-guard`](sender-guard) | A timeout does not tell you if the message went out | Reserve each person first, and never retry an unclear send |
-| [`order-intake`](order-intake) | An AI reader can invent a number on an order | Check every value against the words it came from |
-| [`safe-publish`](safe-publish) | A half-finished update breaks a live page | Seal, check, switch in one step, and roll back on any mismatch |
+| [Glass cut planner](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner) | Glass snaps edge to edge, so most packing layouts cannot be cut | [Try it](https://mohammed-ghanim-siddiqui.github.io/glass-cut-planner/) |
+| [Gate ledger](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger) | A guard's phone loses signal in the middle of a shift change | [Try it](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/) |
+| [WhatsApp sender guard](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard) | A timeout does not tell you if the message went out | [Try it](https://mohammed-ghanim-siddiqui.github.io/whatsapp-sender-guard/) |
+| [Order intake AI](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai) | An AI reader can invent a number on an order | [Try it](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/) |
+| [Solar gap finder](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder) | A missing reading looks like a dead plant | [Try it](https://mohammed-ghanim-siddiqui.github.io/solar-gap-finder/) |
+| [Resume evidence match](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match) | Keyword software cannot tell doing from listing | [Try it](https://mohammed-ghanim-siddiqui.github.io/resume-evidence-match/) |
+| [Lead audit desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk) | Somewhere in 60,000 leads are people nobody called | [Try it](https://mohammed-ghanim-siddiqui.github.io/lead-audit-desk/) |
+| [Safe publish](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish) | A half-finished update breaks a live page | [Try it](https://mohammed-ghanim-siddiqui.github.io/safe-publish/) |
+
+The folders here hold the first versions of five of them, behind [the page linked above](https://mohammed-ghanim-siddiqui.github.io/factory-systems/).
 
 ## Run it
 
@@ -43,8 +55,6 @@ To see the site locally, run `python3 -m http.server` and open `localhost:8000`.
   <source media="(prefers-color-scheme: dark)" srcset="images/flow-wide-dark.svg">
   <img src="images/flow-wide-light.svg" width="100%" alt="How an order moves through the factory: enquiry, quotation, order, plant, dispatch and certificate, with the tools I built at each stop">
 </picture>
-
-Read the [case studies](CASE-STUDIES.md) for what I built, how each one stays safe, and what I would still improve.
 
 ## What this is not
 

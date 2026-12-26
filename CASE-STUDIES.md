@@ -18,7 +18,7 @@ Figures come from my project reports up to December 2026. Customer names, amount
 
 **What I would improve.** Many of the failed sends were held back by the platform. Better consent and smaller, warmer lists matter more than any code.
 
-The idea in code: [`sender-guard`](sender-guard)
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/whatsapp-sender-guard/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard)
 
 ## Gate attendance
 
@@ -32,7 +32,7 @@ The idea in code: [`sender-guard`](sender-guard)
 
 **Result.** 102 workers in 11 departments, in live use since November 2026, with 3,600+ entries and exits. 136 automated tests.
 
-The idea in code: [`gate-ledger`](gate-ledger)
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
 
 ## Order Studio
 
@@ -46,7 +46,7 @@ The idea in code: [`gate-ledger`](gate-ledger)
 
 **What I would improve.** It works as a workspace with drafts and exports. A shared order database, with one ID that follows an order all the way through, is the next step.
 
-The idea in code: [`order-intake`](order-intake)
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai)
 
 ## Document centre
 
@@ -60,7 +60,7 @@ The idea in code: [`order-intake`](order-intake)
 
 **Result.** 414 current documents tracked, 318 PDFs checked for integrity, 190 automated checks passed.
 
-The idea in code: [`safe-publish`](safe-publish)
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/safe-publish/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish)
 
 ## Hiring desk
 
@@ -76,6 +76,8 @@ The idea in code: [`safe-publish`](safe-publish)
 
 **What I would improve.** It still undervalues people moving between related trades, and it needs testing on real, consented resumes.
 
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/resume-evidence-match/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match)
+
 ## Solar plant data
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-solar-dark.svg"><img src="images/card-solar-light.svg" width="560" alt="Solar plant data"></picture>
@@ -88,6 +90,8 @@ The idea in code: [`safe-publish`](safe-publish)
 
 **Result.** 75 plants. Of 14,030 plant-days on record, 11,097 were collected automatically.
 
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/solar-gap-finder/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder)
+
 ## Lead audit desk
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-leads-dark.svg"><img src="images/card-leads-light.svg" width="560" alt="Lead audit desk"></picture>
@@ -99,6 +103,8 @@ The idea in code: [`safe-publish`](safe-publish)
 **How it stays safe.** The page ships with no lead data. Everything is processed and kept in the user's own browser.
 
 **Result.** The full export loads in about three seconds.
+
+Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/lead-audit-desk/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk)
 
 ## Training academies
 
