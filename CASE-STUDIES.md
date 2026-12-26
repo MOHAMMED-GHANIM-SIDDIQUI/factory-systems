@@ -2,7 +2,7 @@
 
 These are ten of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
 
-The figures come from my project reports up to December 2026. Customer names, amounts and private links are not included.
+The figures come from my project reports and the live registers, up to 26 December 2026. Customer names, amounts and private links are not included.
 
 ## Railway invoice register
 
@@ -40,7 +40,7 @@ The figures come from my project reports up to December 2026. Customer names, am
 
 **Safeguards.** Each contact is reserved before the API is called. A dry run is done before every campaign, and sending is paused if the number's quality rating drops. Opt-outs are permanent, and failed sends are not retried automatically.
 
-**Results.** 4,200+ messages sent, 2,200+ delivered, and 876 contacts added to the call list.
+**Results.** 4,400+ messages sent, 2,300+ delivered, and 923 contacts added to the call list.
 
 **Next steps.** Many of the failed sends were held back by the platform. Better consent records and smaller, more relevant lists would help more than further changes to the code.
 
@@ -56,7 +56,7 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/whatsapp-
 
 **Safeguards.** Every tap has its own request ID, so a repeated upload does not create a second entry or change the time. Corrections need a reason and are stored next to the original entry.
 
-**Results.** In use since November 2026 for 102 workers in 11 departments, with 3,600+ entries and exits recorded and 136 automated tests.
+**Results.** In use since November 2026 for about 100 workers across the factory, with 3,700+ entries and exits recorded and 136 automated tests.
 
 [Recording of the app with sample workers](https://mohammed-ghanim-siddiqui.github.io/#gate). Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
 
