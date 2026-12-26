@@ -1,21 +1,23 @@
 # Sender guard
 
-Sits between a contact list and the WhatsApp Cloud API, and makes sure nobody is messaged twice.
+Sits between a contact list and the WhatsApp Cloud API and prevents duplicate messages.
 
-**The rule that matters.** Write "reserved" before calling the API. If the program stops halfway, or the API never answers, the person is already on record and the next run skips them. An unclear send is parked for a human. The code never decides to try again.
+Each contact is marked as reserved before the API is called. If the program stops or the API does not respond, the next run skips that contact. Unclear sends are held for a person to check and are not retried automatically.
 
-**Before a live run**
+## Before a live run
 
-- A dry run is the default. It lists who would be messaged and why everyone else was left out.
-- A live run needs the name of the person who approved it.
-- It stops if the number's quality rating is not green.
-- People without consent, people who opted out, and people messaged in the last seven days are skipped.
+- Campaigns run in dry-run mode by default and list who will be messaged and who is excluded.
+- A live run requires the name of the person who approved it.
+- Sending stops if the number's quality rating is not green.
+- Contacts without consent, contacts who opted out and contacts messaged in the last seven days are skipped.
 
-**After sending**
+## After sending
 
-- Receipts can arrive late, twice or out of order. A status only moves forward.
-- "Stop" is final. "Not now" is a pause.
+- Delivery receipts can arrive late, twice or out of order, so a status only moves forward.
+- "Stop" is treated as a permanent opt-out and "not now" as a pause.
 
-`fake-api.js` stands in for the real API, including timeouts where the message was delivered anyway.
+`fake-api.js` is a mock of the real API and includes timeouts where the message was still delivered.
 
-**Tests.** The same campaign runs four times with 40% timeouts. No number is ever messaged twice.
+## Tests
+
+The same campaign is run four times with 40% of requests timing out, and each number receives at most one message.

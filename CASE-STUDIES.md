@@ -1,129 +1,129 @@
 # Case studies
 
-Eight of the 30+ tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer. I map the work, build, test, launch, support and train staff in English, Hindi and Hinglish. I build by directing AI coding agents and testing what they produce.
+These are eight of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
 
-Figures come from my project reports up to December 2026. Customer names, amounts and private links are left out.
+The figures come from my project reports up to December 2026. Customer names, amounts and private links are not included.
 
 ## WhatsApp outreach
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-whatsapp-dark.svg"><img src="images/card-whatsapp-light.svg" width="560" alt="WhatsApp outreach"></picture>
 
-**The need.** Reach a large contact list from two business numbers, never message anyone twice, and catch every reply.
+**Requirement.** Contact a large list of customers from two business numbers, avoid sending duplicates, and collect the replies in one place.
 
-**What I built.** Two WhatsApp Business numbers running on n8n and the WhatsApp Cloud API, with Google Sheets as the register. Incoming messages get an automatic first reply and land in a call list. On Instagram, a comment with a keyword gets a direct message back. Each Meta ad opens WhatsApp with its own first line, so every chat can be traced to the ad that started it.
+**Solution.** The system runs on n8n and the WhatsApp Cloud API, with Google Sheets as the register. Incoming messages receive an automatic first reply and are added to a call list. On Instagram, a comment with a keyword triggers a direct message. Each Meta ad opens WhatsApp with its own first line, so a chat can be traced back to the ad.
 
-**How it stays safe.** Each person is reserved before the API is called. A dry run comes first, and sending pauses when the number's quality rating drops. "Stop messages" is final. Failed sends are never retried automatically.
+**Safeguards.** Each contact is reserved before the API is called. A dry run is done before every campaign, and sending is paused if the number's quality rating drops. Opt-outs are permanent, and failed sends are not retried automatically.
 
-**Result.** 4,200+ messages sent and 2,200+ delivered, feeding a call list of 876 contacts.
+**Results.** 4,200+ messages sent, 2,200+ delivered, and 876 contacts added to the call list.
 
-**What I would improve.** Many of the failed sends were held back by the platform. Better consent and smaller, warmer lists matter more than any code.
+**Next steps.** Many of the failed sends were held back by the platform. Better consent records and smaller, more relevant lists would help more than further changes to the code.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/whatsapp-sender-guard/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/whatsapp-sender-guard/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard)
 
 ## Gate attendance
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-gate-dark.svg"><img src="images/card-gate-light.svg" width="560" alt="Gate attendance"></picture>
 
-**The need.** Record a whole shift arriving at once, on a guard's phone with a weak signal.
+**Requirement.** Record a full shift arriving at the same time, using a guard's phone with a weak signal.
 
-**What I built.** The guard taps a name. The time is saved on the phone at once and uploads in small batches in the background. Supervisors confirm who is present, with a photo.
+**Solution.** The guard taps a name and the time is saved on the phone immediately. Entries are uploaded in small batches in the background. Supervisors confirm who is present with a photo.
 
-**How it stays safe.** Every tap has its own request ID, so a repeated upload cannot create a second visit or change the time. Corrections need a reason and sit beside the original entry.
+**Safeguards.** Every tap has its own request ID, so a repeated upload does not create a second entry or change the time. Corrections need a reason and are stored next to the original entry.
 
-**Result.** 102 workers in 11 departments, in live use since November 2026, with 3,600+ entries and exits. 136 automated tests.
+**Results.** In use since November 2026 for 102 workers in 11 departments, with 3,600+ entries and exits recorded and 136 automated tests.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/gate-ledger/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger)
 
 ## Order Studio
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-orders-dark.svg"><img src="images/card-orders-light.svg" width="560" alt="Order Studio"></picture>
 
-**The need.** Turn a PDF invoice into a production order without retyping sizes, quantities and fabrication notes.
+**Requirement.** Prepare production orders from PDF invoices without retyping sizes, quantities and fabrication notes.
 
-**What I built.** A studio that reads the PDF, or uses OCR on a scan, and turns it into an editable production order. The source page stays open beside the extracted fields.
+**Solution.** Order Studio reads the PDF, or uses OCR for a scan, and creates an editable production order. The source page stays open next to the extracted fields.
 
-**How it stays safe.** Nothing goes out until a person has reviewed it. If the underlying information changes, the earlier approval is cleared.
+**Safeguards.** Each order is reviewed by a person before it is issued. If the source information changes, the earlier approval is cleared.
 
-**What I would improve.** It works as a workspace with drafts and exports. A shared order database, with one ID that follows an order all the way through, is the next step.
+**Next steps.** It currently works as a workspace with drafts and exports. I would like to add a shared order database with one ID that follows an order through every stage.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/order-intake-ai/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai)
 
-## Document centre
+## Document register
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-documents-dark.svg"><img src="images/card-documents-light.svg" width="560" alt="Document centre"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-documents-dark.svg"><img src="images/card-documents-light.svg" width="560" alt="Document register"></picture>
 
-**The need.** Show staff one current version of every invoice, quotation and test certificate.
+**Requirement.** Give staff one current version of every invoice, quotation and test certificate.
 
-**What I built.** Online editors with automatic numbering, and one register that links every document to its earlier versions. Test certificates fill themselves in from the invoice and wait for quality approval.
+**Solution.** Online editors with automatic numbering, and a register that links each document to its earlier versions. Test certificates are filled in from the invoice and then sent for quality approval.
 
-**How it stays safe.** Each PDF is matched to a hash of its data. The register keeps showing the last good version while a new one is built and checked.
+**Safeguards.** Each PDF is matched to a hash of its data. While a new version is being created and checked, the register continues to show the last approved one.
 
-**Result.** 414 current documents tracked, 318 PDFs checked for integrity, 190 automated checks passed.
+**Results.** 414 current documents tracked, 318 PDFs checked for integrity, and 190 automated checks passed.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/safe-publish/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/safe-publish/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish)
 
-## Hiring desk
+## Resume screening
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-hiring-dark.svg"><img src="images/card-hiring-light.svg" width="560" alt="Hiring desk"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-hiring-dark.svg"><img src="images/card-hiring-light.svg" width="560" alt="Resume screening"></picture>
 
-**The need.** Compare a stack of resumes with one job, and be able to explain every score afterwards.
+**Requirement.** Compare a set of resumes with a job description and be able to explain each score later.
 
-**What I built.** A desk that compares a resume with the job, shows the exact line behind each point, and carries the candidate through to interview papers and forms. It reads English, Hindi and Hinglish.
+**Solution.** The tool compares each resume with the job and shows the line that supports each point. It then helps prepare the interview papers and forms. It works with English, Hindi and Hinglish.
 
-**How it stays safe.** The scoring uses written rules, not a model, so every score can be explained. Resumes stay in the browser. HR makes the decision.
+**Safeguards.** Scoring uses written rules instead of a model, so each score can be explained. Resumes stay in the browser, and HR makes the final decision.
 
-**Result.** On 38 made-up resumes I had not used for tuning, the first suggestion was right on 29. The version before it managed 14.
+**Results.** On 38 sample resumes that were not used for tuning, the first suggestion was correct for 29. The earlier version was correct for 14.
 
-**What I would improve.** It still undervalues people moving between related trades, and it needs testing on real, consented resumes.
+**Next steps.** It still scores people moving between related trades too low, and it needs to be tested on real resumes with consent.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/resume-evidence-match/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/resume-evidence-match/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match)
 
-## Solar plant data
+## Solar data
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-solar-dark.svg"><img src="images/card-solar-light.svg" width="560" alt="Solar plant data"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-solar-dark.svg"><img src="images/card-solar-light.svg" width="560" alt="Solar data"></picture>
 
-**The need.** Follow 75 rooftop plants whose readings sit in several monitoring portals.
+**Requirement.** Track 75 rooftop plants whose readings are spread across several monitoring portals.
 
-**What I built.** Automatic collection from the portals into one register, organised by plant and day, with a performance dashboard on top.
+**Solution.** Readings are collected automatically from the portals into one register, organised by plant and day, with a performance dashboard built on top.
 
-**How it stays safe.** A missing reading is shown as missing. Counting it as zero would make a healthy plant look broken.
+**Safeguards.** Missing readings are shown as missing. Counting them as zero would make a healthy plant look faulty.
 
-**Result.** 75 plants. Of 14,030 plant-days on record, 11,097 were collected automatically.
+**Results.** 75 plants covered. Of 14,030 plant-days on record, 11,097 were collected automatically.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/solar-gap-finder/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/solar-gap-finder/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder)
 
-## Lead audit desk
+## Lead audit
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-leads-dark.svg"><img src="images/card-leads-light.svg" width="560" alt="Lead audit desk"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-leads-dark.svg"><img src="images/card-leads-light.svg" width="560" alt="Lead audit"></picture>
 
-**The need.** Check the team's follow-up rules across a lead export of more than 60,000 rows.
+**Requirement.** Check the sales team's follow-up rules across an export of more than 60,000 leads.
 
-**What I built.** A single page that loads the export and checks it against the team's own rules: same-day entry, 48-hour follow-up, a reason for every lost lead. It prepares reminders and a weekly report.
+**Solution.** A single page that loads the export and checks it against the team's rules: same-day entry, follow-up within 48 hours, and a reason for every lost lead. It also prepares reminders and a weekly report.
 
-**How it stays safe.** The page ships with no lead data. Everything is processed and kept in the user's own browser.
+**Safeguards.** The page does not contain any lead data. The export is processed and stored in the user's own browser.
 
-**Result.** The full export loads in about three seconds.
+**Results.** The full export loads in about three seconds.
 
-Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/lead-audit-desk/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk)
+Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/lead-audit-desk/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk)
 
 ## Training academies
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/card-training-dark.svg"><img src="images/card-training-light.svg" width="560" alt="Training academies"></picture>
 
-**The need.** Give new staff the same grounding in glass and solar, in the language they are most comfortable with.
+**Requirement.** Give new staff the same basic training in glass and solar, in the language they are most comfortable with.
 
-**What I built.** Two online academies with short lessons, films, games and daily practice, in English, Hindi and Hinglish. Staff sign in by email and can carry on from any device.
+**Solution.** Two online academies with short lessons, films, games and daily practice, in English, Hindi and Hinglish. Staff sign in by email and can continue on any device.
 
-**Result.** 68 lessons across glass and solar, with completion records. Hands-on skill is still judged on the shop floor.
+**Results.** 68 lessons across glass and solar, with completion records. Practical skills are still assessed on the shop floor.
 
-## Films drawn in code
+## Marketing films
 
-<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="images/films.webp" width="100%" alt="Forty-five short films playing side by side: newspaper cut-outs, a burning sun, a cat in a police line-up, breaking glass"></a>
+<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="images/films.webp" width="100%" alt="Frames from 45 short marketing films playing side by side"></a>
 
-**The need.** Explain glass and solar to customers who will never visit the factory.
+**Requirement.** Explain glass and solar products to customers who may not visit the factory.
 
-**What I built.** More than 160 short films, drawn in code with Claude: product films, installation guides, 3D rooftop solar sites, glass science, a newspaper called The Birkan Times and a set of lifelike 3D reels. They have music, sound and voices in English and Hinglish.
+**Solution.** I have produced more than 160 short films in code with Claude. They include product films, installation guides, 3D rooftop solar sites, a newspaper-style series called The Birkan Times and a set of realistic 3D reels. The music, sound and voice-over are in English and Hinglish.
 
-**How it stays consistent.** After the first thirty, I packed the method into a Claude plugin: five skills, a 3D engine for factory sites, twenty drawing styles, a bank of sourced facts, and a critic agent that can review a film without having seen it made.
+**Process.** After the first thirty films, I turned the workflow into a Claude plugin with five skills, a 3D engine for solar sites, twenty visual styles, a set of sourced facts and a review step.
 
-[Watch the newest 45](https://mohammed-ghanim-siddiqui.github.io/#films)
+[Watch the 45 most recent films](https://mohammed-ghanim-siddiqui.github.io/#films)

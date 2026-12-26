@@ -1,19 +1,19 @@
 # Gate ledger
 
-Attendance that survives a bad network, in two small files.
+Attendance tracking for an unreliable network, in two small files.
 
-- `outbox.js` runs on the guard's phone. A tap is stored with a request ID and the screen moves on. Entries stay in the outbox until the ledger confirms them.
-- `ledger.js` is the record. Nothing is edited or deleted. If a request ID arrives again, it returns the first receipt and saves nothing.
+- `outbox.js` runs on the guard's phone. Each tap is stored with a request ID, and stays in the outbox until the ledger confirms it.
+- `ledger.js` is an append-only record. If the same request ID arrives again, it returns the original receipt and does not add a new entry.
 
-**Why both halves matter.** When a request gets no answer, the phone cannot know if it was saved. Sending again might count someone twice. Not sending might lose them. With a request ID made at the tap, sending again is always safe.
+## Rules
 
-**Other choices**
+- Corrections are added as new entries with a name and a reason. The original entry is kept.
+- A missing exit is shown as "inside" and is not counted as zero hours.
+- Two entries in a row for the same person are flagged for review.
+- Guards can record entries. HR can also correct them and read reports.
 
-- Corrections are new entries with a name and a reason. The original stays.
-- A missing exit shows as "inside". It never becomes zero hours.
-- Two entries in a row are flagged for a person to check.
-- Guards can record but not read reports or correct. HR can do all three.
+## Tests
 
-**Tests.** 200 taps go through a network that loses 30% of requests and 30% of answers. Exactly 200 entries come out.
+200 taps are sent through a network that loses 30% of requests and 30% of responses, and the ledger ends with exactly 200 entries.
 
-**Not included.** This version keeps everything in memory. A real one needs storage, sign-in and a server.
+This version keeps data in memory. Production use would also need storage, sign-in and a server.

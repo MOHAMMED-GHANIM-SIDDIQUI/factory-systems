@@ -1,16 +1,16 @@
 # Glass cut planner
 
-Plans how to cut an order out of stock sheets, and compares which sheet sizes are worth keeping.
+Plans how to cut an order from stock sheets and compares different sheet sizes.
 
-Glass is scored and snapped, so a cut has to run edge to edge across the piece you are cutting. That rules out most of the layouts a general packing library gives you.
+Glass has to be cut from one edge of the piece to the other, so most layouts from a general packing library cannot be used.
 
-**How it works**
+## How it works
 
-1. Start a new sheet. For every stock size, try four orderings of the panes and three ways of splitting what is left.
-2. Place each pane where it leaves the thinnest strip, then cut the leftover into two pieces that are still rectangles.
-3. Keep the layout that uses the most glass. Repeat until every pane is placed.
+1. For each stock size, try four pane sequences and three ways of splitting the remaining glass.
+2. Place each pane where it leaves the narrowest offcut, and split the rest into two rectangles.
+3. Keep the layout that uses the most glass, and repeat until every pane is placed.
 
-This is a greedy method. It is quick enough to re-plan while someone types, but it does not promise the best possible answer.
+This is a greedy method. It is fast enough to update while someone types, but it does not guarantee the best possible layout.
 
 ```js
 import { planCuts } from "./planner.js";
@@ -23,6 +23,8 @@ const plan = planCuts({
 plan.totals.yield; // share of the bought glass that is used
 ```
 
-Set `rotate: false` for printed or patterned glass. The planner then refuses a pane that does not fit, and never turns it quietly.
+Set `rotate: false` for printed or patterned glass. A pane that does not fit in its original direction is then rejected.
 
-**Tests.** 300 random jobs check that every pane is placed once, nothing overlaps, and no cut runs through a pane.
+## Tests
+
+300 random jobs check that every pane is placed once, that no panes overlap and that no cut passes through a pane.
