@@ -127,3 +127,15 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/lead-audi
 **Process.** After the first thirty films, I turned the workflow into a Claude plugin with five skills, a 3D engine for solar sites, twenty visual styles, a set of sourced facts and a review step.
 
 [Watch the 45 most recent films](https://mohammed-ghanim-siddiqui.github.io/#films)
+
+### Marketing desk
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#marketing-desk"><img src="images/marketing-desk.webp" width="100%" alt="A walkthrough of the marketing desk: a search in Hinglish, three customer questions with their replies, and the full library"></a>
+
+**Requirement.** Help staff find the right film or flyer for a customer and send it.
+
+**Solution.** An internal page that lists 223 films, flyers and print files. Staff can search in English or Hinglish, or choose what the customer said to get a prepared message with a matching film, and then open that message in WhatsApp.
+
+**Safeguards.** The files open only for Birkan accounts. Folders marked "do not post", "old versions" or "on hold" are left out of the list.
+
+[Watch the walkthrough on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#marketing-desk)
