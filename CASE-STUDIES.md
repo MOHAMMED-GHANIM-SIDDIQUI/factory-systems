@@ -118,8 +118,12 @@ Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/lead-audit-
 
 ## Films drawn in code
 
-<img src="images/films.webp" width="760" alt="Four film frames: solar panels going up on a factory roof, an insulated glass unit taken apart, the stress inside a drop of toughened glass, and a sliding partition being opened">
+<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="images/films.webp" width="100%" alt="Forty-five short films playing side by side: newspaper cut-outs, a burning sun, a cat in a police line-up, breaking glass"></a>
 
 **The need.** Explain glass and solar to customers who will never visit the factory.
 
-**What I built.** More than 100 short films, animated in code with Claude: product films, installation guides, 3D rooftop solar sites and glass science. They come in landscape and phone shape, many with English and Hinglish voice-over.
+**What I built.** More than 160 short films, drawn in code with Claude: product films, installation guides, 3D rooftop solar sites, glass science, a newspaper called The Birkan Times and a set of lifelike 3D reels. They have music, sound and voices in English and Hinglish.
+
+**How it stays consistent.** I packed the way we make them into a Claude plugin: five skills, a 3D engine for factory sites, twenty drawing styles, a bank of sourced facts, and a critic agent that reviews each film without having seen it made.
+
+[Watch the newest 45](https://mohammed-ghanim-siddiqui.github.io/#films)
