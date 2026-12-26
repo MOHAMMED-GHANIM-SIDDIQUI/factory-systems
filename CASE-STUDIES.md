@@ -124,6 +124,6 @@ Try the idea: [live page](https://mohammed-ghanim-siddiqui.github.io/lead-audit-
 
 **What I built.** More than 160 short films, drawn in code with Claude: product films, installation guides, 3D rooftop solar sites, glass science, a newspaper called The Birkan Times and a set of lifelike 3D reels. They have music, sound and voices in English and Hinglish.
 
-**How it stays consistent.** I packed the way we make them into a Claude plugin: five skills, a 3D engine for factory sites, twenty drawing styles, a bank of sourced facts, and a critic agent that reviews each film without having seen it made.
+**How it stays consistent.** After the first thirty, I packed the method into a Claude plugin: five skills, a 3D engine for factory sites, twenty drawing styles, a bank of sourced facts, and a critic agent that can review a film without having seen it made.
 
 [Watch the newest 45](https://mohammed-ghanim-siddiqui.github.io/#films)
