@@ -30,7 +30,7 @@ The figures come from my project reports and the live registers, up to 27 Decemb
 
 **Safeguards.** Rows with invalid values are kept out of the totals and listed for correction. A calendar shows which report was missed on which day, and a report that repeats the previous day's figures is marked.
 
-**Results.** The dashboard follows more than 400 orders, from cutting to dispatch. A second one for Eternia, the window division, combines five sources on production, stock, projects and costing. Both open from one admin page that links to 33 tools.
+**Results.** The managing director, executive director and general manager open it every day, so they can check production without asking for a report or visiting the factory. The dashboard follows more than 400 orders, from cutting to dispatch. A second one for Eternia, the window division, combines five sources on production, stock, projects and costing. Both open from one admin page that links to 33 tools.
 
 **Next steps.** The figures are only as current as the daily reports, so the next addition is an automatic reminder when a report is missing.
 
@@ -181,5 +181,7 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/lead-audi
 **Solution.** An internal page that lists 223 films, flyers and print files. Staff can search in English or Hinglish, or choose what the customer said to get a prepared message with a matching film, and then open that message in WhatsApp.
 
 **Safeguards.** The files open only for Birkan accounts. Folders marked "do not post", "old versions" or "on hold" are left out of the list.
+
+**Results.** The page is shared with more than 100 employees, from sales staff to department heads and directors.
 
 [Watch the walkthrough on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#marketing-desk)
