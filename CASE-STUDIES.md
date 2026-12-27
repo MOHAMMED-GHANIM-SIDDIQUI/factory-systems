@@ -8,13 +8,13 @@ The figures come from my project reports and the live registers, up to 27 Decemb
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/#railway"><img src="images/railway-register.webp" width="100%" alt="A recording of the railway invoice register with sample data: an invoice is added from its PDF, a warranty claim is followed, and the auditor checks the entry"></a>
 
-**Requirement.** Birkan makes window glass for Indian Railways. Railway invoices and payments were recorded by hand in separate books, so finding what was still due on a bill meant looking through several of them.
+**Requirement.** Birkan makes window glass for Indian Railways. Railway invoices and payments were recorded by hand in three registers, and more than three people worked with them. Finding what was still due on a bill could take about half a day.
 
 **Solution.** One online register for four financial years. Staff can add an invoice by dropping in its PDF, record payments and deductions against it, and view the same data by invoice, purchase order, date or deduction. Warranty claims are followed from the railway's notice to the refund.
 
 **Safeguards.** The register opens only after a person signs in. There are four roles, and new entries wait for the auditor. If two people change the same invoice, the second save is refused and the newer version is shown. Checked figures can be locked, and the first reading from the book is always kept.
 
-**Results.** 1,577 invoices and 2,214 payment entries moved from the books and compared with each other. The register has been shared by the team since 21 December 2026, with a 59-page guide for new users.
+**Results.** 1,577 invoices and 2,214 payment entries moved from the books and compared with each other. By our estimate, finding a pending payment now takes about a minute. The register has been shared by the team since 21 December 2026, with a 59-page guide for new users.
 
 **Next steps.** New payment book pages still reach me as photos once a month. I would like the team to enter payment advices directly instead.
 
@@ -85,6 +85,8 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/whatsapp-
 **Solution.** Order Studio reads the PDF, or uses OCR for a scan, and creates an editable production order. The source page stays open next to the extracted fields.
 
 **Safeguards.** Each order is reviewed by a person before it is issued. If the source information changes, the earlier approval is cleared.
+
+**Results.** About 10 orders a day now get a complete summary, compared with 1 or 2 a day before. These are estimates from daily use.
 
 **Next steps.** It currently works as a workspace with drafts and exports. I would like to add a shared order database with one ID that follows an order through every stage.
 
