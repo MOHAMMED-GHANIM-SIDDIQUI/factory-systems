@@ -1,8 +1,8 @@
 # Case studies
 
-These are ten of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
+These are eleven of the 30+ internal tools I have built since May 2026 for Birkan Engineering, a glass and solar manufacturer, along with the marketing films. I am the only engineer on the project. My work includes understanding the process, development, testing, rollout, support and staff training. I develop with AI coding agents and test the results myself.
 
-The figures come from my project reports and the live registers, up to 26 December 2026. Customer names, amounts and private links are not included.
+The figures come from my project reports and the live registers, up to 27 December 2026. Customer names, amounts and private links are not included.
 
 ## Railway invoice register
 
@@ -19,6 +19,22 @@ The figures come from my project reports and the live registers, up to 26 Decemb
 **Next steps.** New payment book pages still reach me as photos once a month. I would like the team to enter payment advices directly instead.
 
 [Watch the recording on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#railway). It shows the actual app with sample data.
+
+## Production Command Center
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#command-center"><img src="images/command-center.webp" width="100%" alt="A recording of the production dashboard with sample data: the priorities for the day, the order list, one order with its sources, and the calendar of missing reports"></a>
+
+**Requirement.** Give the managers of the glass factory one view of production. Six daily reports come in from the factory, and order details are kept in several Google Sheets that do not always agree.
+
+**Solution.** A dashboard that reads three workbooks every ten minutes. It opens with the priorities for the day, then shows orders by stage, the output of each department and the glass that had to be cut again. Opening an order shows which sheets its information came from.
+
+**Safeguards.** Rows with invalid values are kept out of the totals and listed for correction. A calendar shows which report was missed on which day, and a report that repeats the previous day's figures is marked.
+
+**Results.** The dashboard follows more than 400 orders, from cutting to dispatch. A second one for Eternia, the window division, combines five sources on production, stock, projects and costing. Both open from one admin page that links to 33 tools.
+
+**Next steps.** The figures are only as current as the daily reports, so the next addition is an automatic reminder when a report is missing.
+
+[Watch the recording on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#command-center). It shows the actual dashboard with sample data.
 
 ## Railway inspection reports
 
@@ -114,7 +130,7 @@ Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/resume-ev
 
 **Safeguards.** Missing readings are shown as missing. Counting them as zero would make a healthy plant look faulty.
 
-**Results.** 75 plants covered. Of 14,030 plant-days on record, 11,097 were collected automatically.
+**Results.** 75 plants covered. Up to August 2026, 11,097 of the 14,030 daily records had been collected automatically.
 
 Public version: [live demo](https://mohammed-ghanim-siddiqui.github.io/solar-gap-finder/), [code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder)
 
